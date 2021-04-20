@@ -7,7 +7,9 @@
 
 Enter documentation here.
 
+![Ultrasonic Bath](https://github.com/KJLeDucKrupnow/technical-writing-KJLK/blob/main/UltrasonicBath.PNG)
 
+_Source: (Scott’s Dental Supply, 2021)_
 
 | Document | Type |
 | :-- | :-- | 
