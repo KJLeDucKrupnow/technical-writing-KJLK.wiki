@@ -8,7 +8,7 @@ Download the DotPass app.
 1. Open the DotPass app.
 1. Choose a pattern. **Caution:** You will use this same pattern every time you use the app, so make sure it is something you will remember. Sharing this pattern with someone else may compromise account security.
 1. If you are happy with the pattern you chose, tap the Done button to move on to the next step. If you are not happy with the pattern you chose, tap the Reset button at the lower left. 
-1. Choose a word that represents the account for which you want to generate a password.
+1. Choose a seed word that represents the account for which you want to generate a password.
 1. To increase the security of your passwords, add a four-digit numerical code to the end of the representative word.
 1. Once you have entered the seed word + four-digit seed pin, tap go on your phone's keyboard.
 
